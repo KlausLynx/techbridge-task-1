@@ -6,8 +6,8 @@
     <title>Internship Tasks — TechBridge 30-Day Web Development Track</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="shortcut icon" href="./images/techbridge-logo.png" type="image/x-icon">
-    <link rel="stylesheet" href="./index.css">
-    <link rel="stylesheet" href="./tasks.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="tasks.css">
 </head>
 <body>
     <header class="navbar">
@@ -20,12 +20,16 @@
             <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
                 <a href="index.html" class="nav-link">Home</a>
                 <a href="programs.html" class="nav-link">Programs</a>
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
                 <a href="tasks.html" class="nav-link active">Internship Tasks</a>
                 <a href="roadmap.html" class="nav-link">Internship Roadmap</a>
                 <a href="challenge.html" class="nav-link">Challenge Hub</a>
             </nav>
 
             <div class="nav-actions">
+                <button id="themeToggle" class="icon-btn" aria-label="Toggle Dark or Light Mode" title="Toggle Theme">
+                    <span id="themeIcon">🌙</span>
+                </button>
                 <button id="mobileMenuBtn" class="icon-btn mobile-only" aria-label="Toggle Menu" aria-expanded="false">
                     ☰
                 </button>
@@ -139,7 +143,6 @@
             </div>
 
             <div class="phases-grid">
-            <!-- Phase 1 -->
             <div class="phase-card">
                 <div>
                 <div class="phase-top">
@@ -158,7 +161,7 @@
                     <span class="phase-tag">Phase 02 &middot; Tasks 3–4</span>
                     <span class="phase-days">Days 8–11</span>
                 </div>
-                <h3 class="phase-name">Structure & Interactivity</h3>
+                <h3 class="phase-name">Structure &amp; Interactivity</h3>
                 <p class="phase-desc">Information architecture, roadmap UX, and introducing JavaScript state to track intern progress.</p>
                 </div>
                 <span class="diff-badge diff-beg-int">Beginner &rarr; Intermediate</span>
@@ -170,7 +173,7 @@
                     <span class="phase-tag">Phase 03 &middot; Tasks 5–6</span>
                     <span class="phase-days">Days 15–19</span>
                 </div>
-                <h3 class="phase-name">Workflows & Data Systems</h3>
+                <h3 class="phase-name">Workflows &amp; Data Systems</h3>
                 <p class="phase-desc">Multi-step intern onboarding forms, input validation, and structured task submission workflows.</p>
                 </div>
                 <span class="diff-badge diff-intermediate">Intermediate</span>
@@ -195,27 +198,23 @@
         <div class="container">
             <div class="section-header">
             <div>
-                <span class="section-eyebrow">Curriculum & Schedule</span>
+                <span class="section-eyebrow">Curriculum &amp; Schedule</span>
                 <h2 class="section-title">Complete 8-Task Internship Roadmap</h2>
             </div>
             <p class="section-note">
-                Click “Deliverables & What You Will Build” on any task card to inspect technical specs and expected outcomes.
+                Click &ldquo;Deliverables &amp; What You Will Build&rdquo; on any task card to inspect technical specs and expected outcomes.
             </p>
             </div>
 
             <div class="roadmap-container">
             <ul class="roadmap-list">
 
-                <!-- TASK 1 -->
                 <li class="roadmap-item is-upcoming">
                 <div class="day-marker-col">
-                    <span class="day-pill">
-                        Day 1
-                    </span>
+                    <span class="day-pill">Day 1</span>
                     <span class="day-sequence-hint">Kickoff &middot; Step 1 of 8</span>
                 </div>
-                <div class="timeline-node" aria-hidden="true">
-                </div>
+                <div class="timeline-node" aria-hidden="true"></div>
                 <article class="task-card">
                     <div class="task-card-header">
                     <div class="task-meta-left">
@@ -231,7 +230,7 @@
                     <summary class="task-summary">
                         <span class="summary-left">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-                        Deliverables & What You Will Build
+                        Deliverables &amp; What You Will Build
                         </span>
                         <span class="summary-chevron">
                         <span>Inspect specs</span>
@@ -264,16 +263,12 @@
                 </article>
                 </li>
 
-                <!-- TASK 2 -->
                 <li class="roadmap-item is-upcoming">
                 <div class="day-marker-col">
-                    <span class="day-pill">
-                    Day 4
-                    </span>
+                    <span class="day-pill">Day 4</span>
                     <span class="day-sequence-hint">+3 Days &middot; Step 2 of 8</span>
                 </div>
-                <div class="timeline-node" aria-hidden="true">
-                </div>
+                <div class="timeline-node" aria-hidden="true"></div>
                 <article class="task-card">
                     <div class="task-card-header">
                     <div class="task-meta-left">
@@ -289,7 +284,7 @@
                     <summary class="task-summary">
                         <span class="summary-left">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-                        Deliverables & What You Will Build
+                        Deliverables &amp; What You Will Build
                         </span>
                         <span class="summary-chevron">
                         <span>Inspect specs</span>
@@ -321,14 +316,12 @@
                 </article>
                 </li>
 
-                <!-- TASK 3  -->
                 <li class="roadmap-item is-upcoming">
                 <div class="day-marker-col">
                     <span class="day-pill">Day 8</span>
                     <span class="day-sequence-hint">+4 Days &middot; Step 3 of 8</span>
                 </div>
-                <div class="timeline-node" aria-hidden="true">
-                </div>
+                <div class="timeline-node" aria-hidden="true"></div>
                 <article class="task-card">
                     <div class="task-card-header">
                     <div class="task-meta-left">
@@ -344,7 +337,7 @@
                     <summary class="task-summary">
                         <span class="summary-left">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-                        Deliverables & What You Will Build
+                        Deliverables &amp; What You Will Build
                         </span>
                         <span class="summary-chevron">
                         <span>Collapse specs</span>
@@ -357,7 +350,7 @@
                         <ul class="deliverables-list">
                             <li>Clear visual timeline presenting all 8 official tasks from Day 1 to Day 26.</li>
                             <li>Visual communication of difficulty tiers from Beginner to Advanced.</li>
-                            <li>Pure HTML5 & CSS3 expandable drawers for task deliverables without JS dependency.</li>
+                            <li>Pure HTML5 &amp; CSS3 expandable drawers for task deliverables without JS dependency.</li>
                         </ul>
                         </div>
                         <div>
@@ -377,7 +370,6 @@
                 </article>
                 </li>
 
-                <!-- TASK 4 -->
                 <li class="roadmap-item is-upcoming">
                 <div class="day-marker-col">
                     <span class="day-pill">Day 11</span>
@@ -399,7 +391,7 @@
                     <summary class="task-summary">
                         <span class="summary-left">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-                        Deliverables & What You Will Build
+                        Deliverables &amp; What You Will Build
                         </span>
                         <span class="summary-chevron">
                         <span>Inspect specs</span>
@@ -432,7 +424,6 @@
                 </article>
                 </li>
 
-                <!-- TASK 5 -->
                 <li class="roadmap-item is-upcoming">
                 <div class="day-marker-col">
                     <span class="day-pill">Day 15</span>
@@ -454,7 +445,7 @@
                     <summary class="task-summary">
                         <span class="summary-left">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-                        Deliverables & What You Will Build
+                        Deliverables &amp; What You Will Build
                         </span>
                         <span class="summary-chevron">
                         <span>Inspect specs</span>
@@ -487,7 +478,6 @@
                 </article>
                 </li>
 
-                <!-- TASK 6 -->
                 <li class="roadmap-item is-upcoming">
                 <div class="day-marker-col">
                     <span class="day-pill">Day 19</span>
@@ -509,7 +499,7 @@
                     <summary class="task-summary">
                         <span class="summary-left">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-                        Deliverables & What You Will Build
+                        Deliverables &amp; What You Will Build
                         </span>
                         <span class="summary-chevron">
                         <span>Inspect specs</span>
@@ -542,7 +532,6 @@
                 </article>
                 </li>
 
-                <!-- TASK 7 -->
                 <li class="roadmap-item is-upcoming">
                 <div class="day-marker-col">
                     <span class="day-pill">Day 22</span>
@@ -564,7 +553,7 @@
                     <summary class="task-summary">
                         <span class="summary-left">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-                        Deliverables & What You Will Build
+                        Deliverables &amp; What You Will Build
                         </span>
                         <span class="summary-chevron">
                         <span>Inspect specs</span>
@@ -597,7 +586,6 @@
                 </article>
                 </li>
 
-                <!-- TASK 8 -->
                 <li class="roadmap-item is-upcoming">
                 <div class="day-marker-col">
                     <span class="day-pill">Day 26</span>
@@ -619,7 +607,7 @@
                     <summary class="task-summary">
                         <span class="summary-left">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-                        Deliverables & What You Will Build
+                        Deliverables &amp; What You Will Build
                         </span>
                         <span class="summary-chevron">
                         <span>Inspect specs</span>
@@ -641,7 +629,7 @@
                             <span class="tech-tag">System Architecture</span>
                             <span class="tech-tag">Design Tokens</span>
                             <span class="tech-tag">Full-App Integration</span>
-                            <span class="tech-tag">QA & Polish</span>
+                            <span class="tech-tag">QA &amp; Polish</span>
                         </div>
                         <div class="milestone-output">
                             Output: <strong>Complete TechBridge Platform</strong>
@@ -692,6 +680,7 @@
                         <li><a href="programs.html#compare">Program Comparison</a></li>
                         <li><a href="tasks.html">Internship Tasks</a></li>
                         <li><a href="roadmap.html">30-Day Roadmap</a></li>
+                        <li><a href="dashboard.html">Intern Dashboard</a></li>
                         <li><a href="challenge.html">Challenge Hub</a></li>
                     </ul>
                 </div>
@@ -729,5 +718,7 @@
             </div>
         </div>
     </footer>
+
+    <script src="index.js"></script>
 </body>
 </html>

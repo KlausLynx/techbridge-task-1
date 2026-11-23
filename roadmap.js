@@ -1,6 +1,5 @@
 let selectedTrack = "data-analytics";
 
-
 const dataAnalyticsTasks = [
     {
         number: 1,
@@ -151,7 +150,6 @@ function getDifficultyBadgeClass(difficulty) {
   }
 }
 
-// 4. FUNCTIONS, 6. CONDITIONAL LOGIC, & 7. DOM MANIPULATION: Render selected track
 function displayTrack(trackName) {
   selectedTrack = trackName;
 
@@ -159,7 +157,6 @@ function displayTrack(trackName) {
   let displayTitle = "";
   let displaySummary = "";
 
-  // Conditional logic to select the right dataset and header details
   if (selectedTrack === "data-analytics") {
     activeTasks = dataAnalyticsTasks;
     displayTitle = "DATA ANALYTICS";
@@ -182,36 +179,32 @@ function displayTrack(trackName) {
     dataAnalyticsBtn.setAttribute("aria-pressed", "false");
   }
 
-  // Update "Currently Viewing" banner in the DOM
   currentTrackName.textContent = displayTitle;
   currentTrackSummary.textContent = displaySummary;
-
-  // Clear existing cards before rendering new track tasks
   tasksContainer.innerHTML = "";
 
-  // Build and append each task card to the DOM
-activeTasks.forEach(function (task) {
-const badgeClass = getDifficultyBadgeClass(task.difficulty);
+  activeTasks.forEach(function (task) {
+    const badgeClass = getDifficultyBadgeClass(task.difficulty);
 
-const card = document.createElement("article");
-card.className = "task-card";
-card.innerHTML = `
-    <div>
-    <div class="task-card-top">
-        <span class="task-number">Task ${task.number}</span>
-        <span class="task-day">${task.day}</span>
-    </div>
-    <h2 class="task-title">${task.title}</h2>
-    <p class="task-desc">${task.description}</p>
-    </div>
-    <div class="task-card-footer">
-    <span class="difficulty-label">Difficulty</span>
-    <span class="badge ${badgeClass}">${task.difficulty}</span>
-    </div>
-`;
+    const card = document.createElement("article");
+    card.className = "task-card";
+    card.innerHTML = `
+      <div>
+        <div class="task-card-top">
+          <span class="task-number">Task ${task.number}</span>
+          <span class="task-day">${task.day}</span>
+        </div>
+        <h2 class="task-title">${task.title}</h2>
+        <p class="task-desc">${task.description}</p>
+      </div>
+      <div class="task-card-footer">
+        <span class="difficulty-label">Difficulty</span>
+        <span class="badge ${badgeClass}">${task.difficulty}</span>
+      </div>
+    `;
 
-tasksContainer.appendChild(card);
-});
+    tasksContainer.appendChild(card);
+  });
 }
 
 dataAnalyticsBtn.addEventListener("click", function () {

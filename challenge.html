@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="shortcut icon" href="./images/techbridge-logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="index.css" />
     <link rel="stylesheet" href="challenge.css" />
 </head>
 <body>
@@ -22,12 +23,16 @@
             <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
                 <a href="index.html" class="nav-link">Home</a>
                 <a href="programs.html" class="nav-link">Programs</a>
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
                 <a href="tasks.html" class="nav-link">Internship Tasks</a>
                 <a href="roadmap.html" class="nav-link">Internship Roadmap</a>
                 <a href="challenge.html" class="nav-link active">Challenge Hub</a>
             </nav>
 
             <div class="nav-actions">
+                <button id="themeToggle" class="icon-btn" aria-label="Toggle Dark or Light Mode" title="Toggle Theme">
+                    <span id="themeIcon">🌙</span>
+                </button>
                 <button id="mobileMenuBtn" class="icon-btn mobile-only" aria-label="Toggle Menu" aria-expanded="false">
                     ☰
                 </button>
@@ -192,6 +197,7 @@
                         <li><a href="programs.html#tracks">Data Analytics</a></li>
                         <li><a href="programs.html#tracks">Web Development</a></li>
                         <li><a href="programs.html#compare">Program Comparison</a></li>
+                        <li><a href="dashboard.html">Intern Dashboard</a></li>
                         <li><a href="tasks.html">Internship Tasks</a></li>
                         <li><a href="roadmap.html">30-Day Roadmap</a></li>
                         <li><a href="challenge.html">Challenge Hub</a></li>
@@ -202,22 +208,22 @@
                     <h3 class="footer-heading">Connect With Us</h3>
                     <ul class="footer-nav-list">
                         <li>
-                            <a target="_blank" href="mailto:techbridgebaslink@gmail.com">
+                            <a target="_blank" rel="noopener noreferrer" href="mailto:techbridgebaslink@gmail.com">
                                 <i class="fa-solid fa-envelope icon"></i> Contact Us
                             </a>
                         </li>
                         <li>
-                            <a target="_blank" href="https://www.facebook.com/p/Baselink-Services-100066771475783/">
+                            <a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/p/Baselink-Services-100066771475783/">
                                 <i class="fa-brands fa-facebook icon"></i> Facebook
                             </a>
                         </li>
                         <li>
-                            <a target="_blank" href="https://twitter.com/techbridge">
+                            <a target="_blank" rel="noopener noreferrer" href="https://twitter.com/techbridge">
                                 <i class="fa-brands fa-x-twitter icon"></i> Twitter / X
                             </a>
                         </li>
                         <li>
-                            <a target="_blank" href="https://www.linkedin.com/company/techbridge-services/">
+                            <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/company/techbridge-services/">
                                 <i class="fa-brands fa-linkedin icon"></i> LinkedIn
                             </a>
                         </li>
@@ -232,6 +238,7 @@
         </div>
     </footer>
 
+    <script src="index.js"></script>
     <script src="challenge.js"></script>
 </body>
 </html>

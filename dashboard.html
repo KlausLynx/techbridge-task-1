@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechBridge | Intern Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="shortcut icon" href="./images/techbridge-logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="dashboard.css" />
+    </head>
+    <body>
+        <header class="navbar">
+            <div class="container nav-container">
+                <a href="index.html" class="brand" aria-label="TechBridge Home">
+                    <img src="./images/techbridge-logo.png" alt="TechBridge Logo" class="brand-logo" />
+                    <span class="brand-text">Tech<span class="brand-accent">Bridge</span></span>
+                </a>
+
+                <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="programs.html" class="nav-link">Programs</a>
+                    <a href="dashboard.html" class="nav-link active">Dashboard</a>
+                    <a href="tasks.html" class="nav-link">Internship Tasks</a>
+                    <a href="roadmap.html" class="nav-link">Internship Roadmap</a>
+                    <a href="challenge.html" class="nav-link">Challenge Hub</a>
+                </nav>
+
+                <div class="nav-actions">
+                    <button id="themeToggle" class="icon-btn" aria-label="Toggle Dark or Light Mode" title="Toggle Theme">
+                        <span id="themeIcon">🌙</span>
+                    </button>
+                    <button id="mobileMenuBtn" class="icon-btn mobile-only" aria-label="Toggle Menu" aria-expanded="false">
+                        ☰
+                    </button>
+                </div>
+            </div>
+        </header>
+
+    <main class="container main-dashboard">
+        <!-- A. Welcome & Internship Progress Section -->
+        <section class="top-overview" aria-label="Intern Welcome and Progress">
+        <div class="welcome-card">
+            <div class="welcome-meta">
+            <span class="track-pill">💻 Web Development Intern</span>
+            <span class="status-pill status-progress" id="internshipStatusBadge">
+                Internship Status: In Progress
+            </span>
+            </div>
+            <h1 id="welcomeHeading">Welcome back, Alex</h1>
+            <p class="welcome-message" id="welcomeMessage">
+            Keep building momentum! Track your 8 core internship tasks below, inspect task deliverables, and jump into practical coding &amp; analytics challenges.
+            </p>
+            <div class="welcome-actions">
+            <button id="continueTaskBtn" class="btn btn-primary">Continue Current Task</button>
+            <a href="challenge.html" class="btn btn-outline">Open Challenge Hub</a>
+            </div>
+        </div>
+
+        <!-- 3. Internship Progress Widget -->
+        <aside class="progress-panel" aria-label="Internship Progress Overview">
+            <div class="progress-top">
+            <div>
+                <span class="section-kicker">INTERNSHIP PROGRESS</span>
+                <h2 id="completedSummary">3 / 8 Tasks Completed</h2>
+            </div>
+            <span class="percent-readout" id="progressPercentage">37.5%</span>
+            </div>
+
+            <div
+            class="progress-track"
+            role="progressbar"
+            id="progressBarTrack"
+            aria-valuenow="37.5"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            >
+            <div class="progress-fill" id="progressBarFill"></div>
+            </div>
+
+            <div class="progress-stats-row">
+            <span id="remainingSummary">5 Tasks Remaining</span>
+            <span id="currentTaskLabel">Current: Task 4</span>
+            </div>
+        </aside>
+        </section>
+
+        <!-- Celebration Banner (Shown when all 8 tasks are completed) -->
+        <section class="celebration-banner hidden" id="celebrationBanner" aria-live="polite">
+        <div class="celebration-content">
+            <span class="celebration-emoji" aria-hidden="true">🎉</span>
+            <div>
+            <h2>All 8 Internship Tasks Completed!</h2>
+            <p>
+                Outstanding work completing your core TechBridge internship milestones. Head over to the Challenge Hub to tackle extra portfolio builds.
+            </p>
+            </div>
+        </div>
+        <a href="challenge.html" class="btn btn-primary">Explore Bonus Challenges</a>
+        </section>
+
+        <!-- 4–7. Task Tracker Section -->
+        <section class="card-section" id="task-tracker" aria-label="Internship Task Tracker">
+        <div class="section-header">
+            <div>
+            <span class="section-kicker">CURRICULUM MILESTONES</span>
+            <h2>Internship Task Tracker (Tasks 1–8)</h2>
+            </div>
+
+            <div class="tracker-tools">
+            <div class="search-wrap">
+                <span class="search-icon" aria-hidden="true">🔍</span>
+                <input
+                type="search"
+                id="taskSearchInput"
+                placeholder="Search tasks by title or topic..."
+                aria-label="Search internship tasks"
+                />
+            </div>
+            <button id="resetProgressBtn" class="btn btn-ghost" title="Reset sample progress">
+                Reset Sample Data
+            </button>
+            </div>
+        </div>
+
+        <!-- Status Filter Bar -->
+        <div class="filter-bar-row">
+            <div class="filter-pills" id="statusFilterGroup" role="group" aria-label="Filter tasks by status">
+            <button class="filter-pill active" data-status="All">All</button>
+            <button class="filter-pill" data-status="Completed">Completed</button>
+            <button class="filter-pill" data-status="In Progress">In Progress</button>
+            <button class="filter-pill" data-status="Not Started">Not Started</button>
+            </div>
+            <p class="filter-count" id="taskCountText" aria-live="polite">Showing 8 of 8 tasks</p>
+        </div>
+
+        <!-- Dynamic Task Cards Grid -->
+        <div class="tasks-grid" id="tasksGrid"></div>
+
+        <!-- Empty Filter State -->
+        <div class="empty-tasks hidden" id="emptyTasksState">
+            <p>No internship tasks match your current filter or search.</p>
+            <button id="clearTaskFiltersBtn" class="btn btn-outline">Show All Tasks</button>
+        </div>
+        </section>
+
+        <!-- 9. Connect Task 5 — Challenge Hub -->
+        <section class="hub-callout-card" id="challenge-hub-preview" aria-label="TechBridge Challenge Hub Connection">
+        <div class="hub-callout-info">
+            <span class="section-kicker">PRACTICE &amp; PORTFOLIO</span>
+            <h2>Challenge Hub</h2>
+            <p>
+            Put your web development and data analytics skills into action with real-world mini-projects, filters, and step-by-step briefs from Task 5.
+            </p>
+        </div>
+        <div class="hub-callout-metric">
+            <div class="hub-stat-box">
+            <span class="hub-stat-number">8</span>
+            <span class="hub-stat-label">Challenges Available</span>
+            </div>
+            <a href="challenge.html" class="btn btn-primary">Explore Challenges →</a>
+        </div>
+        </section>
+
+        <!-- 10–11. Modern Web Technologies & Interactive Explorer -->
+        <section class="card-section" id="tech-explorer" aria-label="Modern Web Technologies Explorer">
+        <div class="section-header">
+            <div>
+            <span class="section-kicker">BEYOND THE BASICS</span>
+            <h2>Modern Web Technologies</h2>
+            <p class="section-subtext">
+                Select a technology below to inspect how modern front-end frameworks and back-end stacks power real web platforms.
+            </p>
+            </div>
+        </div>
+
+        <div class="tech-tabs" id="techTabs" role="tablist" aria-label="Web Technologies">
+            <button class="tech-tab active" role="tab" aria-selected="true" data-tech="nextjs">
+            Next.js
+            </button>
+            <button class="tech-tab" role="tab" aria-selected="false" data-tech="vue">
+            Vue.js
+            </button>
+            <button class="tech-tab" role="tab" aria-selected="false" data-tech="angular">
+            Angular
+            </button>
+            <button class="tech-tab" role="tab" aria-selected="false" data-tech="backend">
+            Backend
+            </button>
+        </div>
+
+        <div class="tech-panel" id="techDetailPanel" role="tabpanel">
+            <!-- Populated dynamically by dashboard.js -->
+        </div>
+        </section>
+    </main>
+
+    <!-- 8. Task Details Modal -->
+    <div
+        class="modal-backdrop hidden"
+        id="taskModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTaskTitle"
+    >
+        <div class="modal-card">
+        <div class="modal-header">
+            <div class="modal-badges">
+            <span class="task-num-badge" id="modalTaskNum">TASK 1</span>
+            <span class="status-badge" id="modalTaskStatus">Completed</span>
+            </div>
+            <button class="close-btn" id="closeTaskModalBtn" aria-label="Close task details modal">
+            &times;
+            </button>
+        </div>
+
+        <div class="modal-body">
+            <h2 id="modalTaskTitle">Task Title</h2>
+            <p class="modal-meta" id="modalTaskDuration">Estimated Time: 3–4 hours</p>
+
+            <div class="modal-block">
+            <h3>Overview</h3>
+            <p id="modalTaskDescription"></p>
+            </div>
+
+            <div class="modal-block">
+            <h3>Key Objectives &amp; Deliverables</h3>
+            <ul class="modal-list" id="modalTaskDeliverables"></ul>
+            </div>
+
+            <div class="modal-block">
+            <h3>Skills Practiced</h3>
+            <div class="chip-row" id="modalTaskSkills"></div>
+            </div>
+        </div>
+
+        <div class="modal-footer">
+            <button id="modalToggleCompleteBtn" class="btn btn-primary">Mark as Completed</button>
+            <button id="modalCloseSecondaryBtn" class="btn btn-outline">Close</button>
+        </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toastNotification" class="toast" role="status" aria-live="polite"></div>
+
+        <footer class="footer-section">
+            <div class="footer-container">
+                <div class="footer-grid">
+                    <div>
+                        <h2 class="footer-brand-title">Tech<span>Bridge</span></h2>
+                        <p class="footer-tagline">
+                            By Baselink Services Limited — bridging the gap between classroom learning and real-world industry execution.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="footer-heading">Explore</h3>
+                        <ul class="footer-nav-list">
+                            <li><a href="programs.html#tracks">Data Analytics</a></li>
+                            <li><a href="programs.html#tracks">Web Development</a></li>
+                            <li><a href="programs.html#compare">Program Comparison</a></li>
+                            <li><a href="dashboard.html">Intern Dashboard</a></li>
+                            <li><a href="tasks.html">Internship Tasks</a></li>
+                            <li><a href="roadmap.html">30-Day Roadmap</a></li>
+                            <li><a href="challenge.html">Challenge Hub</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="footer-heading">Connect With Us</h3>
+                        <ul class="footer-nav-list">
+                            <li>
+                                <a target="_blank" rel="noopener noreferrer" href="mailto:techbridgebaslink@gmail.com">
+                                    <i class="fa-solid fa-envelope icon"></i> Contact Us
+                                </a>
+                            </li>
+                            <li>
+                                <a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/p/Baselink-Services-100066771475783/">
+                                    <i class="fa-brands fa-facebook icon"></i> Facebook
+                                </a>
+                            </li>
+                            <li>
+                                <a target="_blank" rel="noopener noreferrer" href="https://twitter.com/techbridge">
+                                    <i class="fa-brands fa-x-twitter icon"></i> Twitter / X
+                                </a>
+                            </li>
+                            <li>
+                                <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/company/techbridge-services/">
+                                    <i class="fa-brands fa-linkedin icon"></i> LinkedIn
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2026 TechBridge Internship Program. All rights reserved.</p>
+                    <p>Baselink Services Limited &bull; Data Analytics &amp; Web Development</p>
+                </div>
+            </div>
+        </footer>
+
+    <script src="index.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

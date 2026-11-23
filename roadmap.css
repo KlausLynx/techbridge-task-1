@@ -1,29 +1,14 @@
-:root {
-    --primary: var(--primary-color);
-    --primary-dark: var(--green-dark);
-    --primary-light: var(--green-tint);
-    --accent: var(--secondary-color);
-    --text-main: #1e293b;
-    --text-muted: #64748b;
-    --bg-page: #f8fafc;
-    --bg-card: #ffffff;
-    --border: #e2e8f0;
-    --radius: 12px;
-    --shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
-    --transition: 0.25s ease;
-}
-
 .roadmap-hero {
-    background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+    background: linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-subtle) 100%);
     padding: 3.5rem 0 2.5rem;
     text-align: center;
-    border-bottom: 1px solid var(--border);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .program-badge {
     display: inline-block;
-    background: var(--primary-light);
-    color: var(--primary-color);
+    background: var(--primary-soft);
+    color: var(--primary-hover);
     font-weight: 700;
     font-size: 0.85rem;
     padding: 0.35rem 0.9rem;
@@ -35,7 +20,7 @@
 
 .roadmap-hero h1 {
     font-size: clamp(1.85rem, 4vw, 2.65rem);
-    color: var(--accent);
+    color: var(--text-primary);
     margin-bottom: 0.75rem;
 }
 
@@ -48,7 +33,7 @@
 
 .track-selector {
     display: inline-flex;
-    background: #e2e8f0;
+    background: var(--bg-subtle);
     padding: 0.35rem;
     border-radius: 999px;
     gap: 0.35rem;
@@ -58,7 +43,7 @@
 .track-btn {
     border: none;
     background: transparent;
-    color: var(--text-main);
+    color: var(--text-primary);
     font-weight: 700;
     font-size: 0.95rem;
     padding: 0.75rem 1.6rem;
@@ -68,28 +53,28 @@
 }
 
 .track-btn:hover {
-    color: var(--primary-color);
+    color: var(--primary-hover);
 }
 
 .track-btn.active {
     background: var(--primary-color);
-    color: #ffffff;
+    color: var(--text-on-dark);
     box-shadow: 0 4px 10px rgba(57, 199, 0, 0.28);
 }
 
 .viewing-banner {
     max-width: 720px;
     margin: 0 auto;
-    background: var(--bg-card);
-    border: 1px solid var(--border);
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
     border-left: 5px solid var(--primary-color);
-    border-radius: var(--radius);
+    border-radius: var(--radius-md);
     padding: 1rem 1.35rem;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 0.25rem;
-    box-shadow: var(--shadow);
+    box-shadow: var(--shadow-sm);
 }
 
 .viewing-label {
@@ -102,7 +87,7 @@
 
 .viewing-value {
     font-size: 1.25rem;
-    color: var(--primary-color);
+    color: var(--primary-hover);
     letter-spacing: 0.04em;
 }
 
@@ -122,15 +107,15 @@
     flex-wrap: wrap;
     gap: 0.45rem;
     margin-bottom: 1.5rem;
-    background: var(--bg-card);
+    background: var(--bg-surface);
     padding: 1rem;
-    border-radius: var(--radius);
-    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
 }
 
 .day-node {
-    background: var(--primary-light);
-    color: var(--secondary-color);
+    background: var(--primary-soft);
+    color: var(--primary-hover);
     font-weight: 700;
     font-size: 0.85rem;
     padding: 0.35rem 0.75rem;
@@ -154,7 +139,7 @@
 
 .legend-title {
     font-weight: 700;
-    color: var(--text-main);
+    color: var(--text-primary);
 }
 
 .legend-sep {
@@ -191,11 +176,11 @@
 }
 
 .task-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
     padding: 1.5rem;
-    box-shadow: var(--shadow);
+    box-shadow: var(--shadow-sm);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -204,7 +189,7 @@
 
 .task-card:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.09);
+    box-shadow: var(--shadow-md);
 }
 
 .task-card-top {
@@ -220,12 +205,12 @@
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    color: var(--primary-color);
+    color: var(--primary-hover);
 }
 
 .task-day {
-    background: #f1f5f9;
-    color: var(--accent);
+    background: var(--bg-subtle);
+    color: var(--text-primary);
     font-weight: 700;
     font-size: 0.82rem;
     padding: 0.25rem 0.65rem;
@@ -234,7 +219,7 @@
 
 .task-title {
     font-size: 1.15rem;
-    color: var(--accent);
+    color: var(--text-primary);
     margin-bottom: 0.6rem;
 }
 
@@ -246,7 +231,7 @@
 }
 
 .task-card-footer {
-    border-top: 1px solid var(--border);
+    border-top: 1px solid var(--border-color);
     padding-top: 0.85rem;
     display: flex;
     justify-content: space-between;
@@ -269,12 +254,12 @@
     .track-selector {
         display: flex;
         flex-direction: column;
-        border-radius: var(--radius);
+        border-radius: var(--radius-md);
         width: 100%;
     }
 
     .track-btn {
         width: 100%;
-        border-radius: 8px;
+        border-radius: var(--radius-sm);
     }
 }

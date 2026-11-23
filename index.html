@@ -1,12 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechBridge – Connecting Technology</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="shortcut icon" href="./images/techbridge-logo.png" type="image/x-icon">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <title>Tech Bridge – Connecting Technology</title>
-    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
     <header class="navbar">
@@ -19,12 +22,16 @@
             <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
                 <a href="index.html" class="nav-link active">Home</a>
                 <a href="programs.html" class="nav-link">Programs</a>
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
                 <a href="tasks.html" class="nav-link">Internship Tasks</a>
                 <a href="roadmap.html" class="nav-link">Internship Roadmap</a>
                 <a href="challenge.html" class="nav-link">Challenge Hub</a>
             </nav>
 
             <div class="nav-actions">
+                <button id="themeToggle" class="icon-btn" aria-label="Toggle Dark or Light Mode" title="Toggle Theme">
+                    <span id="themeIcon">🌙</span>
+                </button>
                 <button id="mobileMenuBtn" class="icon-btn mobile-only" aria-label="Toggle Menu" aria-expanded="false">
                     ☰
                 </button>
@@ -35,15 +42,15 @@
     <section class="hero-section">
         <div class="hero">
             <h1 class="hero-title">Build Real Experiences with <span>Tech Bridge</span></h1>
-            <p class="tagline">Bridging learning to real-world experiences</p>          
+            <p class="tagline">Bridging learning to real-world experiences</p>
             <div class="hero-content">
                 <p class="hero-description">
-                    TechBridge by Baselink Services Limited is an organization designed to empower aspiring developers and data analysts. <br> We bridge the gap between classroom theory and industry execution through practical projec-based learning and guided internships.
+                    TechBridge by Baselink Services Limited is an organization designed to empower aspiring developers and data analysts. <br> We bridge the gap between classroom theory and industry execution through practical project-based learning and guided internships.
                 </p>
             </div>
             <div class="hero-buttons">
-                <a target="_blank" href="https://forms.gle/8EbdSy5ttGfLZfjv5?utm_source=chatgpt.com" class="hero-button">Apply for Internship <i class="fa-solid fa-arrow-right"></i></a>
-                <a target="_blank" href="https://chat.whatsapp.com/FqpBvYS4oaK32cXDxc8JIS?utm_source=chatgpt.com" class="hero-button"> Join Our Community <i class="fa-solid fa-users fa-com"></i></a>
+                <a target="_blank" rel="noopener noreferrer" href="https://forms.gle/8EbdSy5ttGfLZfjv5?utm_source=chatgpt.com" class="hero-button">Apply for Internship <i class="fa-solid fa-arrow-right"></i></a>
+                <a target="_blank" rel="noopener noreferrer" href="https://chat.whatsapp.com/FqpBvYS4oaK32cXDxc8JIS?utm_source=chatgpt.com" class="hero-button">Join Our Community <i class="fa-solid fa-users fa-com"></i></a>
             </div>
         </div>
     </section>
@@ -55,17 +62,17 @@
                 <p><i class="fa-solid fa-clock"></i> Duration:</p>
                 <p>3 Months</p>
             </div>
-                
+
             <div>
                 <p><i class="fa-solid fa-bullseye"></i> Primary Focus:</p>
-                <p>Data Analysis & Web Development</p>
+                <p>Data Analysis &amp; Web Development</p>
             </div>
-                
+
             <div>
                 <p><i class="fa-solid fa-certificate"></i> Endorsement:</p>
                 <p>Performance-Based Recommendation Letter</p>
             </div>
-                
+
             <div>
                 <p><i class="fa-solid fa-users icon"></i> Active Community:</p>
                 <p>Direct peer network via our dedicated WhatsApp group</p>
@@ -93,9 +100,9 @@
                             <span>HTML5 / CSS3</span>
                             <span>JavaScript ES6+</span>
                             <span>Tailwind CSS</span>
-                            <span>Git & GitHub</span>
+                            <span>Git &amp; GitHub</span>
                         </div>
-                        <a target="_blank" href="https://forms.gle/8EbdSy5ttGfLZfjv5?utm_source=chatgpt.com" class="program-card-button">Apply for Web Development</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://forms.gle/8EbdSy5ttGfLZfjv5?utm_source=chatgpt.com" class="program-card-button">Apply for Web Development</a>
                     </div>
                 </div>
 
@@ -112,7 +119,7 @@
                             <span>Data Visualization</span>
                             <span>Python Analytics</span>
                         </div>
-                        <a target="_blank" href="https://forms.gle/8EbdSy5ttGfLZfjv5?utm_source=chatgpt.com" class="program-card-button">Apply for Data Analysis</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://forms.gle/8EbdSy5ttGfLZfjv5?utm_source=chatgpt.com" class="program-card-button">Apply for Data Analysis</a>
                     </div>
                 </div>
             </div>
@@ -133,13 +140,13 @@
                     <p>Outstanding participants who successfully complete project requirements and demonstrate commitment receive a verified TechBridge Recommendation Letter to accelerate their employment search.</p>
                 </div>
             </div>
-            <a target="_blank" href="https://forms.gle/8EbdSy5ttGfLZfjv5?utm_source=chatgpt.com" class="hero-button">Join Internship</a>
+            <a target="_blank" rel="noopener noreferrer" href="https://forms.gle/8EbdSy5ttGfLZfjv5?utm_source=chatgpt.com" class="hero-button">Join Internship</a>
         </div>
 
         <div class="internship-framework">
             <div>
                 <h3>Internship Framework</h3>
-            </div>    
+            </div>
             <div class="framework-benefits">
                 <div class="framework-benefit">
                     <i class="fa-solid fa-check icon"></i>
@@ -151,7 +158,7 @@
                 </div>
                 <div class="framework-benefit">
                     <i class="fa-solid fa-check icon"></i>
-                    <p>Evaluation & Code/Dataset Reviews</p>
+                    <p>Evaluation &amp; Code/Dataset Reviews</p>
                 </div>
                 <div class="framework-benefit">
                     <i class="fa-solid fa-check icon"></i>
@@ -163,10 +170,10 @@
 
     <section class="connect-section">
         <div class="connect">
-            <i class="fa-brands fa-whatsapp"></i> 
+            <i class="fa-brands fa-whatsapp"></i>
             <h2>Join the TechBridge Community</h2>
             <p>Connect with fellow participants, receive cohort updates, and share tech insights inside our active WhatsApp network.</p>
-            <a target="_blank" href="https://chat.whatsapp.com/FqpBvYS4oaK32cXDxc8JIS?utm_source=chatgpt.com" class="hero-button">Join WhatsApp Group</a>
+            <a target="_blank" rel="noopener noreferrer" href="https://chat.whatsapp.com/FqpBvYS4oaK32cXDxc8JIS?utm_source=chatgpt.com" class="hero-button">Join WhatsApp Group</a>
         </div>
     </section>
 
@@ -186,6 +193,7 @@
                         <li><a href="programs.html#tracks">Data Analytics</a></li>
                         <li><a href="programs.html#tracks">Web Development</a></li>
                         <li><a href="programs.html#compare">Program Comparison</a></li>
+                        <li><a href="dashboard.html">Intern Dashboard</a></li>
                         <li><a href="tasks.html">Internship Tasks</a></li>
                         <li><a href="roadmap.html">30-Day Roadmap</a></li>
                         <li><a href="challenge.html">Challenge Hub</a></li>
@@ -196,22 +204,22 @@
                     <h3 class="footer-heading">Connect With Us</h3>
                     <ul class="footer-nav-list">
                         <li>
-                            <a target="_blank" href="mailto:techbridgebaslink@gmail.com">
+                            <a target="_blank" rel="noopener noreferrer" href="mailto:techbridgebaslink@gmail.com">
                                 <i class="fa-solid fa-envelope icon"></i> Contact Us
                             </a>
                         </li>
                         <li>
-                            <a target="_blank" href="https://www.facebook.com/p/Baselink-Services-100066771475783/">
+                            <a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/p/Baselink-Services-100066771475783/">
                                 <i class="fa-brands fa-facebook icon"></i> Facebook
                             </a>
                         </li>
                         <li>
-                            <a target="_blank" href="https://twitter.com/techbridge">
+                            <a target="_blank" rel="noopener noreferrer" href="https://twitter.com/techbridge">
                                 <i class="fa-brands fa-x-twitter icon"></i> Twitter / X
                             </a>
                         </li>
                         <li>
-                            <a target="_blank" href="https://www.linkedin.com/company/techbridge-services/">
+                            <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/company/techbridge-services/">
                                 <i class="fa-brands fa-linkedin icon"></i> LinkedIn
                             </a>
                         </li>
@@ -225,5 +233,7 @@
             </div>
         </div>
     </footer>
+
+    <script src="index.js"></script>
 </body>
 </html>

@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TechBridge | 30-Day Internship Roadmap</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="roadmap.css" />
+    <link rel="shortcut icon" href="./images/techbridge-logo.png" type="image/x-icon">
     <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="roadmap.css">
 </head>
 <body>
     <header class="navbar">
@@ -19,12 +20,16 @@
             <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
                 <a href="index.html" class="nav-link">Home</a>
                 <a href="programs.html" class="nav-link">Programs</a>
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
                 <a href="tasks.html" class="nav-link">Internship Tasks</a>
                 <a href="roadmap.html" class="nav-link active">Internship Roadmap</a>
                 <a href="challenge.html" class="nav-link">Challenge Hub</a>
             </nav>
 
             <div class="nav-actions">
+                <button id="themeToggle" class="icon-btn" aria-label="Toggle Dark or Light Mode" title="Toggle Theme">
+                    <span id="themeIcon">🌙</span>
+                </button>
                 <button id="mobileMenuBtn" class="icon-btn mobile-only" aria-label="Toggle Menu" aria-expanded="false">
                     ☰
                 </button>
@@ -125,6 +130,7 @@
                         <li><a href="programs.html#compare">Program Comparison</a></li>
                         <li><a href="tasks.html">Internship Tasks</a></li>
                         <li><a href="roadmap.html">30-Day Roadmap</a></li>
+                        <li><a href="dashboard.html">Intern Dashboard</a></li>
                         <li><a href="challenge.html">Challenge Hub</a></li>
                     </ul>
                 </div>
@@ -162,6 +168,8 @@
             </div>
         </div>
     </footer>
+
+    <script src="index.js"></script>
     <script src="roadmap.js"></script>
 </body>
 </html>
