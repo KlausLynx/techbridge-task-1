@@ -1,6 +1,3 @@
-// =========================================
-// 1. API & Intern Configuration
-// =========================================
 const API_BASE_URL =
   window.location.port === "3000" ? "" : "http://localhost:3000";
 
@@ -131,9 +128,7 @@ const modalToggleCompleteBtn = document.getElementById("modalToggleCompleteBtn")
 
 const toastNotificationEl = document.getElementById("toastNotification");
 
-// =========================================
-// 4. Helpers & Progress Functions
-// =========================================
+
 function setApiStatus(isConnected) {
   apiStatusIndicatorEl.classList.remove("api-connected", "api-offline");
   if (isConnected) {
@@ -209,9 +204,6 @@ function showToast(message) {
   }, 2500);
 }
 
-// =========================================
-// 5. API Fetch & Update Functions
-// =========================================
 async function fetchAllTasks() {
   loadingStateEl.classList.remove("hidden");
   errorStateEl.classList.add("hidden");
@@ -364,9 +356,6 @@ function renderTasks() {
     .join("");
 }
 
-// =========================================
-// 7. Task Details Modal
-// =========================================
 function syncModalState(task) {
   const statusSlug = getStatusClass(task.status);
   modalTaskNumEl.textContent = `TASK ${task.id}`;
@@ -427,9 +416,6 @@ function closeTaskModal() {
   modalTaskId = null;
 }
 
-// =========================================
-// 8. Technology Explorer Rendering
-// =========================================
 function renderTechnologyPanel(techKey) {
   const tech = technologiesData[techKey] || technologiesData.nextjs;
   activeTechKey = techKey;
@@ -459,9 +445,6 @@ function renderTechnologyPanel(techKey) {
   `;
 }
 
-// =========================================
-// 9. Event Listeners
-// =========================================
 statusFilterGroupEl.addEventListener("click", (event) => {
   const pill = event.target.closest(".filter-pill");
   if (!pill) return;
@@ -557,9 +540,6 @@ techTabsEl.addEventListener("click", (event) => {
   renderTechnologyPanel(tab.dataset.tech);
 });
 
-// =========================================
-// 10. Initial Load
-// =========================================
 welcomeHeadingEl.textContent = `Welcome back, ${internProfile.name}`;
 welcomeMessageEl.textContent = internProfile.welcomeMessage;
 
