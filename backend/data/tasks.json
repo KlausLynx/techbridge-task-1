@@ -1,0 +1,138 @@
+[
+    {
+        "id": 1,
+        "title": "TechBridge Landing Page",
+        "description": "Design and build a responsive TechBridge homepage with a clear value proposition, track overview, and call-to-action sections.",
+        "status": "Completed",
+        "duration": "3–4 hours",
+        "skills": [
+        "HTML5",
+        "CSS Flexbox & Grid",
+        "Responsive Design"
+        ],
+        "deliverables": [
+        "Structured header with navigation links and hero section.",
+        "Responsive layout tested on desktop, tablet, and mobile viewports.",
+        "Clean typography and consistent brand color tokens."
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Track & Program Overview Page",
+        "description": "Create a dedicated section comparing TechBridge tracks, curriculum highlights, and intern expectations using structured cards.",
+        "status": "Completed",
+        "duration": "3–4 hours",
+        "skills": [
+        "Semantic HTML",
+        "Card Layouts",
+        "Visual Hierarchy"
+        ],
+        "deliverables": [
+        "Side-by-side comparison cards for Data Analytics and Web Development.",
+        "Clear breakdown of core skills and learning outcomes.",
+        "Accessible contrast and spacing across sections."
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Interactive Form & Validation",
+        "description": "Build an intern inquiry or application form featuring input validation, clear error messages, and interactive submission feedback.",
+        "status": "Completed",
+        "duration": "4 hours",
+        "skills": [
+        "JavaScript DOM",
+        "Form Validation",
+        "Event Listeners"
+        ],
+        "deliverables": [
+        "Validation checks for required fields, email format, and selected track.",
+        "Helpful inline error states without page reloads.",
+        "Confirmation state displayed upon valid submission."
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Multi-Page Navigation & UI Polish",
+        "description": "Connect multiple pages cleanly, refine hover and focus states, and standardize spacing, buttons, and footer consistency.",
+        "status": "Completed",
+        "duration": "3–5 hours",
+        "skills": [
+        "Multi-Page Routing",
+        "CSS Transitions",
+        "UX Consistency"
+        ],
+        "deliverables": [
+        "Working navigation links between pages and page sections.",
+        "Polished interactive states for buttons, links, and cards.",
+        "Consistent header and footer structure across views."
+        ]
+    },
+    {
+        "id": 5,
+        "title": "TechBridge Challenge Hub",
+        "description": "Build an interactive Challenge Hub with Data Analytics and Web Development challenges, track/difficulty filters, and a detail modal.",
+        "status": "Completed",
+        "duration": "5–6 hours",
+        "skills": [
+        "Array Filtering",
+        "Modal UI",
+        "Local Storage"
+        ],
+        "deliverables": [
+        "At least 3 Data Analytics and 3 Web Development challenges.",
+        "Live filtering by track and difficulty without refreshing.",
+        "View Challenge modal displaying full objective, skills, and expected outcome."
+        ]
+    },
+    {
+        "id": 6,
+        "title": "Interactive Intern Dashboard",
+        "description": "Create a dashboard featuring progress metrics, dynamic task cards (Tasks 1–8), status filters, Challenge Hub link, and Tech Explorer.",
+        "status": "Completed",
+        "duration": "4–6 hours",
+        "skills": [
+        "Dynamic Rendering",
+        "Progress Calculations",
+        "Interactive Tabs"
+        ],
+        "deliverables": [
+        "Live completed/remaining task count and percentage progress bar.",
+        "Filterable task list (All, Completed, In Progress, Not Started).",
+        "Interactive Modern Web Technologies explorer and task details modal."
+        ]
+    },
+    {
+        "id": 7,
+        "title": "Task Management REST API",
+        "description": "Build a Node.js + Express REST API backed by JSON data and connect it to the Intern Dashboard via fetch() with loading and error states.",
+        "status": "Completed",
+        "duration": "4–6 hours",
+        "skills": [
+        "Node.js",
+        "Express.js",
+        "REST API & fetch()"
+        ],
+        "deliverables": [
+        "Working GET /api/tasks, GET /api/tasks/:id, and PUT /api/tasks/:id endpoints.",
+        "Dashboard loading spinner/message and error state when API is offline.",
+        "Live task status updates persisted on the server."
+        ]
+    },
+    {
+        "id": 8,
+        "title": "Capstone Portfolio & Final Review",
+        "description": "Consolidate your best work, verify responsiveness and accessibility across devices, and prepare a walkthrough of your internship builds.",
+        "status": "Not Started",
+        "duration": "4–6 hours",
+        "skills": [
+        "Code Organization",
+        "QA & Responsiveness",
+        "Technical Presentation"
+        ],
+        "deliverables": [
+        "Clean folder structure with separated frontend and backend code.",
+        "Verified layout and interactions on desktop, tablet, and mobile.",
+        "Complete project overview ready for mentor review."
+        ]
+    }
+]
